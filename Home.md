@@ -2,6 +2,7 @@
 * [Wifi cracking full tutorial](https://github.com/brannondorsey/wifi-cracking)
 * [Wifite auto hack tool](https://www.youtube.com/watch?v=1uA2uPxY7ZA)
 * [Cloud pw cracking](https://gpuhash.me/)
+* [Complete DB of wordlists](https://weakpass.com/)
 
 
 
