@@ -5,7 +5,7 @@
 * [Complete DB of wordlists](https://weakpass.com/)
 
 # ECPPT Cheat sheets
-* [ECCPT Hints & Tips] (https://www.doyler.net/security-not-included/ecppt-exam)
+* [ECCPT Hints & Tips](https://www.doyler.net/security-not-included/ecppt-exam)
 
 
 
