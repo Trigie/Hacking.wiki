@@ -4,6 +4,9 @@
 * [Cloud pw cracking](https://gpuhash.me/)
 * [Complete DB of wordlists](https://weakpass.com/)
 
+# Web app
+* [Security Iditios](http://securityidiots.com/Web-Pentest/)
+
 # ECPPT Cheat sheets
 * [ECCPT Hints & Tips](https://www.doyler.net/security-not-included/ecppt-exam)
 
