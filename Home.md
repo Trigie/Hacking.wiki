@@ -9,9 +9,10 @@
 ## SQL Injection
 Find table with column_name username
 SELECT table_schema, table_name FROM information_schema.columns WHERE column_name = 'username';
-
 Finding # of columns in table
 http://www.website.com/articles.php?id=3 order by 1/*
+
+*[SQL Injection Pocket Reference](https://docs.google.com/document/d/1rO_LCBKJY0puvRhPhAfTD2iNVPfR4e9KiKDpDE2enMI/preview#)
 
 
 # ECPPT Cheat sheets
