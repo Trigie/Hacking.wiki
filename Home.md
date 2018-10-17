@@ -18,6 +18,10 @@ http://www.website.com/articles.php?id=3 order by 1/*
 # ECPPT Cheat sheets
 * [ECCPT Hints & Tips](https://www.doyler.net/security-not-included/ecppt-exam)
 
+# Rootktz
+https://lazybatman.com/weevely-shell/
+https://github.com/epinna/weevely3/wiki/Bypass-disabled-system-shell-functions-via-mod_cgi-and-.htaccess
+
 
 
 
