@@ -22,6 +22,9 @@ http://www.website.com/articles.php?id=3 order by 1/*
 https://lazybatman.com/weevely-shell/
 https://github.com/epinna/weevely3/wiki/Bypass-disabled-system-shell-functions-via-mod_cgi-and-.htaccess
 
+#Microsoft AD
+smbclient om naar smb clients te connecten
+https://sql--injection.blogspot.com/p/active-directory.html
 
-
-
+HacktheboxEU
+https://github.com/Hackplayers/hackthebox-writeups/tree/master/machines/Active
