@@ -28,3 +28,9 @@ https://sql--injection.blogspot.com/p/active-directory.html
 
 HacktheboxEU
 https://github.com/Hackplayers/hackthebox-writeups/tree/master/machines/Active
+
+#Buffer overflow stuff
+https://www.doyler.net/security-not-included/easy-rm-to-mp3-converter-2-7-3-buffer-overflow-exploit-tutorial
+https://www.corelan.be/index.php/2009/07/19/exploit-writing-tutorial-part-1-stack-based-overflows/
+https://www.exploit-db.com/docs/28475.pdf
+http://www.primalsecurity.net/0x0-exploit-tutorial-buffer-overflow-vanilla-eip-overwrite-2/
